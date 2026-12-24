@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<!-- Mirrored from www.11-76.com/themes/focus/index-SINGLE-IMAGE.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 22 Jul 2025 10:56:01 GMT -->
+<head>
+        <meta charset="utf-8">
+        <title>
+Sairaj Parab        </title>
+        <meta content="" name="description">
+        <meta content="" name="author">
+        <meta content="" name="keywords">
+        <meta content="height=device-height, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+        <!-- Focus v1.3 || ex nihilo || August - September 2017 -->
+        <!-- style start -->
+        <link href="css/plugins.css" media="all" rel="stylesheet" type="text/css">
+        <link href="css/style.css" media="all" rel="stylesheet" type="text/css"><!-- style end -->
+        <!-- google fonts start -->
+        <link href="http://fonts.googleapis.com/css?family=Raleway:100,200,300,400,500,600,700,800,900%7CMontserrat:400,700%7CPlayfair+Display+SC:400,400i,700,700i,900,900i" rel="stylesheet" type=
+        "text/css"><!-- google fonts end -->
+    </head>
+    <body>
+        <!-- Preloader -->
+<div id="preloader">
+  <div class="circle-loader">
+    <img src="img/TWFlogo.jpg" alt="Logo" class="preloader-logo">
+  </div>
+</div>
+
+<!-- CSS -->
+<style>
+/* Fullscreen overlay */
+#preloader {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+/* Outer circular border */
+.circle-loader {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 6px solid transparent;
+  border-top-color: #3b5998; /* change color */
+  border-right-color: #3b5998;
+  animation: spin 1.5s linear infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* Logo inside */
+.preloader-logo {
+  width: 150px;
+  height: auto;
+  border-radius: 50%;
+}
+
+/* Rotation animation */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+</style>
+
+<!-- JS -->
+<script>
+window.addEventListener("load", function(){
+  const preloader = document.getElementById("preloader");
+  preloader.style.opacity = "0";
+  setTimeout(() => { preloader.style.display = "none"; }, 500);
+});
+</script>
+
+        <!-- navigation start -->
+            <!-- container start -->
+<div class="container-fluid">
+                <div class="navbar-header fadeIn-element">
+                    <!-- logo start -->
+                    <div class="logo">
+    <a class="navbar-brand logo" href="#">
+        <!-- logo light start -->
+        <img alt="Logo" class="logo-light" src="img/twflight.png" style="height:160px; width:auto;">
+        <!-- logo light end -->
+
+        
+    </a>
+</div>
+                </div><!-- main navigation start -->
+                <div class="main-navigation fadeIn-element">
+                    <div class="navbar-header">
+                        <button aria-expanded="false" class="navbar-toggle collapsed" data-target="#navbar-collapse" data-toggle="collapse" type="button"><span class="sr-only">Toggle
+                        navigation</span> <span class="icon-bar"></span> <span class="icon-bar"></span> <span class="icon-bar"></span></button>
+                    </div>
+                    <div class="collapse navbar-collapse" id="navbar-collapse">
+                        <!-- menu start -->
+                       <ul class="nav navbar-nav navbar-right">
+                            <li>
+                                <a class="page-scroll link-underline-menu active" href="index.html">Home</a>
+                            </li>
+                            
+                            <li>
+                                <a class="page-scroll link-underline-menu" href="#contact">Contact</a>
+                            </li>
+                        </ul><!-- menu end -->
+                    </div>
+                </div><!-- main navigation end -->
+
+            </div><!-- container end -->
+        </nav><!-- navigation end -->
+
+        
+        
+        <style>
+/* Make the navbar background black */
+.navbar,
+.navbar-default,
+.navbar-collapse,
+.navbar-header,
+.navbar .navbar-nav,
+.navbar .container,
+.navbar .container-fluid {
+  background-color: #000 !important;
+  border: none !important;
+}
+
+/* Make all navbar text/menu links white */
+.navbar-nav > li > a,
+.navbar-nav > li > a:visited,
+.navbar-nav > li > a:active,
+.navbar-nav > li > a:focus,
+.navbar .navbar-brand {
+  color: #fff !important;
+}
+
+/* Active/hover effect for better UX */
+.navbar-nav > li > a.active,
+.navbar-nav > li > a:hover,
+.navbar-nav > li > a:focus {
+  color: #ffd700 !important;
+  background: transparent !important;
+}
+
+  .navbar,
+.container-fluid {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #000 !important;
+}
+
+
+
+</style>
+
+
+
+
+
+<section class="creator-section">
+
+  <div class="creator-heading">
+    <h2>Meet Our Creators</h2>
+  </div>
+
+  <div class="card-grid" id="creatorGrid"></div>
+
+</section>
+
+<!-- PORTFOLIO POPUP -->
+<div class="portfolio-modal" id="portfolioModal">
+  <div class="portfolio-container">
+
+    <div class="portfolio-header">
+      <div>
+        <span>CREATOR PORTFOLIO</span>
+        <h2 id="portfolioName"></h2>
+        <p>Explore the creative work and portfolio.</p>
+      </div>
+
+      <button class="close-portfolio" onclick="closePortfolio()">×</button>
+    </div>
+
+    <div class="portfolio-gallery" id="portfolioGallery"></div>
+
+    <button class="back-btn" onclick="closePortfolio()">
+      ← Back to Creators
+    </button>
+
+  </div>
+</div>
+
+<!-- IMAGE LIGHTBOX -->
+<div class="image-lightbox" id="imageLightbox" onclick="closeLightbox()">
+  <button class="lightbox-close">×</button>
+  <img id="lightboxImage" src="" alt="Portfolio Image">
+</div>
+
+
+<style>
+
+  
+/* =====================================
+   CREATOR SECTION
+===================================== */
+
+.creator-section {
+  padding: 75px 5%;
+  background: #f8f5f2;
+}
+
+.creator-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.creator-heading span {
+  color: #c19a6b;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.creator-heading h2 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  color: #222;
+  margin: 12px 0;
+}
+
+.creator-heading p {
+  color: #777;
+  font-size: 14px;
+}
+
+/* =====================================
+   CREATOR GRID
+===================================== */
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 1600px;
+  margin: auto;
+  align-items: stretch;
+}
+
+.creator-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  cursor: pointer;
+  overflow: hidden;
+  min-width: 0;
+  transition: 0.35s ease;
+}
+
+.creator-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* CREATOR IMAGES */
+
+.creator-card img {
+  width: 100%;
+  height: 380px;
+  padding: 0;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  background: #fff;
+}
+
+.creator-info {
+  margin-top: auto;
+  padding: 20px 10px;
+  text-align: center;
+}
+
+.creator-info h3 {
+  font-family: Georgia, serif;
+  font-size: 19px;
+  margin: 0;
+  color: #292929;
+}
+
+.creator-info p {
+  font-size: 11px;
+  color: #ff5a3c;
+  letter-spacing: 2px;
+  margin-top: 9px;
+}
+
+/* =====================================
+   PORTFOLIO MODAL
+===================================== */
+
+.portfolio-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: #f8f5f2;
+  z-index: 99999;
+  overflow-y: auto;
+  padding: 45px 5%;
+}
+
+.portfolio-modal.active {
+  display: block;
+}
+
+.portfolio-container {
+  max-width: 1400px;
+  margin: auto;
+}
+
+.portfolio-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 35px;
+}
+
+.portfolio-header span {
+  color: #ff5a3c;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.portfolio-header h2 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  margin: 10px 0;
+  color: #222;
+}
+
+.portfolio-header p {
+  color: #777;
+}
+
+.close-portfolio {
+  border: none;
+  background: #222;
+  color: white;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  font-size: 28px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* =====================================
+   PORTFOLIO GALLERY
+===================================== */
+
+.portfolio-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+
+.portfolio-gallery img {
+  width: 100%;
+  height: auto;
+  max-height: 600px;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  cursor: pointer;
+  background: #fff;
+  transition: 0.3s ease;
+}
+
+.portfolio-gallery img:hover {
+  transform: scale(1.015);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* =====================================
+   BACK BUTTON
+===================================== */
+
+.back-btn {
+  margin: 40px 0;
+  padding: 14px 28px;
+  background: #ff5a3c;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #222;
+}
+
+/* =====================================
+   IMAGE LIGHTBOX
+===================================== */
+
+.image-lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.95);
+  z-index: 100000;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.image-lightbox.active {
+  display: flex;
+}
+
+.image-lightbox img {
+  max-width: 95%;
+  max-height: 90vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.lightbox-close {
+  position: absolute;
+  right: 30px;
+  top: 15px;
+  background: none;
+  color: white;
+  border: none;
+  font-size: 42px;
+  cursor: pointer;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 992px) {
+
+  .card-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .creator-card img {
+    height: 320px;
+  }
+
+  .portfolio-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+
+  .creator-section {
+    padding: 45px 20px;
+  }
+
+  .creator-heading {
+    margin-bottom: 35px;
+  }
+
+  .creator-heading h2 {
+    font-size: 30px;
+  }
+
+  .creator-heading p {
+    font-size: 13px;
+  }
+
+  /* ONE CREATOR PER ROW */
+
+  .card-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+    width: 100%;
+  }
+
+  .creator-card {
+    width: 100%;
+  }
+
+  /* LARGE FULL IMAGE */
+
+  .creator-card img {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    padding: 0;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    background: #fff;
+  }
+
+  .creator-info {
+    margin-top: 0;
+    padding: 16px 10px 20px;
+    text-align: center;
+  }
+
+  .creator-info h3 {
+    font-size: 21px;
+  }
+
+  .creator-info p {
+    font-size: 10px;
+  }
+
+  /* PORTFOLIO MODAL */
+
+  .portfolio-modal {
+    padding: 25px 15px;
+  }
+
+  .portfolio-header {
+    margin-bottom: 25px;
+  }
+
+  .portfolio-header h2 {
+    font-size: 27px;
+  }
+
+  .portfolio-header p {
+    font-size: 13px;
+  }
+
+  .close-portfolio {
+    width: 38px;
+    height: 38px;
+    font-size: 24px;
+  }
+
+  /* ONE PORTFOLIO IMAGE PER ROW */
+
+  .portfolio-gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    width: 100%;
+  }
+
+  .portfolio-gallery img {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    background: #fff;
+  }
+
+  /* BACK BUTTON */
+
+  .back-btn {
+    margin: 25px 0;
+    padding: 13px 22px;
+  }
+
+  /* LIGHTBOX */
+
+  .image-lightbox {
+    padding: 15px;
+  }
+
+  .image-lightbox img {
+    max-width: 100%;
+    max-height: 85vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .lightbox-close {
+    right: 15px;
+    top: 8px;
+  }
+
+}
+
+</style>
+
+<script>
+const creators = [
+  "Chum Darang",
+  "Leisha Patidar",
+  "Aastha Shah",
+  "Harsh Rane",
+  "Aasttha Ssidana",
+  "Devishi Madan",
+  "Yashi Tank",
+  "Alina Namazi",
+  "Sai Godbole",
+  "Dev Rayani",
+  "Niharika NM",
+  "Vrushali Jawale"
+];
+
+const creatorGrid = document.getElementById("creatorGrid");
+
+creators.forEach((name, index) => {
+
+  const folder = name;
+
+  const card = document.createElement("div");
+  card.className = "creator-card";
+
+  card.innerHTML = `
+    <img src="img/creators/${folder}/1.jpg" alt="${name}">
+    <div class="creator-info">
+      <h3>${name}</h3>
+    </div>
+  `;
+
+  card.onclick = () => openPortfolio(name, folder);
+
+  creatorGrid.appendChild(card);
+});
+
+
+function openPortfolio(name, folder) {
+
+  document.getElementById("portfolioName").textContent = name;
+
+  const gallery = document.getElementById("portfolioGallery");
+
+  gallery.innerHTML = "";
+
+  for (let i = 1; i <= 9; i++) {
+
+    const img = document.createElement("img");
+
+    img.src = `img/creators/${folder}/${i}.jpg`;
+    img.alt = `${name} Portfolio ${i}`;
+    img.loading = "lazy";
+
+    img.onclick = () => openLightbox(img.src);
+
+    gallery.appendChild(img);
+  }
+
+  document.getElementById("portfolioModal").classList.add("active");
+
+  document.body.style.overflow = "hidden";
+
+  document.getElementById("portfolioModal").scrollTop = 0;
+}
+
+
+function closePortfolio() {
+
+  document.getElementById("portfolioModal").classList.remove("active");
+
+  document.body.style.overflow = "";
+}
+
+
+function openLightbox(src) {
+
+  document.getElementById("lightboxImage").src = src;
+
+  document.getElementById("imageLightbox").classList.add("active");
+}
+
+
+function closeLightbox() {
+
+  document.getElementById("imageLightbox").classList.remove("active");
+}
+
+
+document.addEventListener("keydown", function(e) {
+
+  if (e.key === "Escape") {
+    closeLightbox();
+    closePortfolio();
+  }
+
+});
+</script>
+
+
+
+
+<!-- CONTACT HEADER -->
+<section id="contact" class="contact-header">
+  <div class="contact-header-container">
+    <h1>Get in Touch</h1>
+    <p>
+      Have questions, want to book a shoot, or need more details about our photography services?
+      We’d love to hear from you. Fill out the form below and we’ll get back to you soon.
+    </p>
+  </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="contact-section">
+  <div class="contact-container">
+    <h2>Contact Us</h2>
+
+    <form id="whatsappForm">
+
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name"
+          placeholder="Enter your name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email"
+          placeholder="Enter your email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone"
+          placeholder="Enter your phone number" required>
+      </div>
+
+      <div class="form-group">
+        <label for="type">Type of Photography</label>
+        <input type="text" id="type" name="type"
+          placeholder="e.g. Wedding, Pre-Wedding, Event" required>
+      </div>
+
+      <div class="form-group">
+        <label for="date">Event Date</label>
+        <input type="date" id="date" name="date" required>
+      </div>
+
+      <div class="form-group">
+        <label for="venue">Event Venue / Location</label>
+        <input type="text" id="venue" name="venue"
+          placeholder="Enter event venue or location" required>
+      </div>
+
+      <div class="form-group">
+        <label for="guests">Number of Guests</label>
+        <input type="number" id="guests" name="guests"
+          placeholder="e.g. 200" min="1" required>
+      </div>
+
+      <div class="form-group">
+        <label for="functions">Number of Functions</label>
+        <input type="number" id="functions" name="functions"
+          placeholder="e.g. 3" min="1" required>
+      </div>
+
+      <div class="form-group">
+        <label for="requirements">Additional Requirements</label>
+        <textarea id="requirements" name="requirements" rows="4"
+          placeholder="Tell us about your photography requirements, special requests, etc."></textarea>
+      </div>
+
+      <button type="submit">Send Message</button>
+
+    </form>
+  </div>
+</section>
+
+<style>
+
+/* CONTACT HEADER */
+.contact-header {
+  background-color: #f0e9e0;
+  padding: 60px 20px 0;
+  text-align: center;
+}
+
+.contact-header-container {
+  max-width: 800px;
+  margin: auto;
+}
+
+.contact-header h1 {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.contact-header h1::after {
+  content: "";
+  position: absolute;
+  width: 70px;
+  height: 3px;
+  background-color: #c19a6b;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -8px;
+}
+
+.contact-header p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-top: 25px;
+  line-height: 1.6;
+}
+
+/* CONTACT SECTION */
+.contact-section {
+  background-color: #f0e9e0;
+  padding: 70px 20px;
+}
+
+.contact-container {
+  width: 100%;
+  max-width: 600px;
+  box-sizing: border-box;
+  background: #fff;
+  padding: 40px;
+  margin: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+.contact-container h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #333;
+  position: relative;
+}
+
+.contact-container h2::after {
+  content: "";
+  position: absolute;
+  width: 60px;
+  height: 3px;
+  background-color: #c19a6b;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -8px;
+}
+
+/* FORM FIELDS */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.contact-container label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #444;
+}
+
+.contact-container input,
+.contact-container textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  color: #333;
+  background: #fff;
+}
+
+.contact-container textarea {
+  resize: vertical;
+}
+
+.contact-container input:focus,
+.contact-container textarea:focus {
+  border-color: #c19a6b;
+  outline: none;
+}
+
+/* SUBMIT BUTTON */
+.contact-container button {
+  width: 100%;
+  padding: 14px;
+  background-color: #c19a6b;
+  border: none;
+  color: white;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.contact-container button:hover {
+  background-color: #a98559;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 550px) {
+  .contact-header {
+    padding: 45px 20px 0;
+  }
+
+  .contact-header h1 {
+    font-size: 2rem;
+  }
+
+  .contact-header p {
+    font-size: 1rem;
+  }
+
+  .contact-section {
+    padding: 45px 15px;
+  }
+
+  .contact-container {
+    padding: 25px 20px;
+  }
+
+  .contact-container h2 {
+    font-size: 1.7rem;
+  }
+}
+
+</style>
+
+<script>
+document.getElementById("whatsappForm").addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  // Your WhatsApp number
+  const phoneNumber = "918087709424";
+
+  // Collect form details
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const type = document.getElementById("type").value.trim();
+  const date = document.getElementById("date").value;
+  const venue = document.getElementById("venue").value.trim();
+  const guests = document.getElementById("guests").value;
+  const functions = document.getElementById("functions").value;
+  const requirements = document.getElementById("requirements").value.trim();
+
+  // Format WhatsApp message
+  const message = `Hello! I would like to inquire about your photography services.
+
+📛 *Full Name:* ${name}
+📧 *Email:* ${email}
+📞 *Phone:* ${phone}
+
+📸 *Type of Photography:* ${type}
+📅 *Event Date:* ${date}
+📍 *Venue:* ${venue}
+👥 *Number of Guests:* ${guests}
+🎉 *Number of Functions:* ${functions}
+
+📝 *Additional Requirements:*
+${requirements || "None"}
+
+Looking forward to hearing from you. Thank you!`;
+
+  // Open WhatsApp
+  const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+
+  window.open(url, "_blank");
+
+});
+</script>
+
+
+<!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- Footer -->
+<footer style="background: #111; color: white; padding: 20px 10px; font-family: Arial, sans-serif;">
+  <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; max-width: 1200px; margin: auto;">
+
+    <!-- Left: Copyright -->
+    <div style="flex: 1 1 100%; text-align: center; margin-bottom: 10px;">
+      <p style="margin: 0; font-size: 14px;">&copy; 2025 Sairaj Parab. All Rights Reserved.</p>
+    </div>
+
+    <!-- Center: Contact Info -->
+    <div style="flex: 1 1 100%; text-align: center; margin-bottom: 10px;">
+      <p style="margin: 5px 0;"><a href="https://wa.me/918087709424" style="color: #25D366; text-decoration: none;"><i class="fab fa-whatsapp"></i> +91 8087709424</a> | 
+      <a href="tel:+918169076952" style="color: #1E90FF; text-decoration: none;"><i class="fas fa-phone"></i> +91 8169076952</a></p>
+      <p style="margin: 5px 0;"><a href="mailto:Thewedframe@gmail.com" style="color: white; text-decoration: none;"><i class="fas fa-envelope"></i> Thewedframe@gmail.com</a></p>
+    </div>
+
+    <!-- Right: Social Media -->
+   <div style="flex: 1 1 100%; text-align: center;">
+      <a href="https://www.instagram.com/thewedframe?igsh=bnljNXc4dzY3emdm" style="color: white; margin: 0 8px; font-size: 18px;"><i class="fab fa-instagram"></i></a>
+<a href="https://wa.me/918087709424" target="_blank" style="color: white; margin: 0 8px; font-size: 18px;">
+  <i class="fab fa-whatsapp"></i>
+</a>
+    </div>
+
+    <!-- Made by -->
+    <div style="flex: 1 1 100%; text-align: center; margin-top: 10px; font-size: 13px; color: #ccc;">
+      Made with ❤️ by Pranit Mankar & Rudra Parab
+    </div>
+
+  </div>
+</footer>
+
+<!-- Responsive Styling -->
+<style>
+  @media (min-width: 600px) {
+    footer div {
+      flex: 1 1 auto !important;
+      text-align: left !important;
+    }
+    footer div:nth-child(3) {
+      text-align: right !important;
+    }
+    footer div:nth-child(2) {
+      text-align: center !important;
+    }
+  }
+</style>
+
+      
+      
+        <!-- to top arrow start -->
+        <a class="page-scroll" href="#home">
+        <div class="to-top-arrow">
+            <span class="ion-ios-arrow-up"></span>
+        </div></a><!-- to top arrow end -->
+    
+        <!-- scripts start -->
+        <script src="https://maps.googleapis.com/maps/api/js" type="text/javascript">
+        </script> 
+        <script src="js/plugins.js" type="text/javascript">
+        </script> 
+        <script src="js/focus.js">
+        </script><!-- scripts end -->
+    </body>
+
+<!-- Mirrored from www.11-76.com/themes/focus/index-SINGLE-IMAGE.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 22 Jul 2025 10:56:14 GMT -->
+</html>
