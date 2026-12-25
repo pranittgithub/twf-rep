@@ -168,7 +168,6 @@ window.addEventListener("load", function(){
 
 <section class="events-section" id="events">
   <div class="events-heading">
-    <span>THE WED FRAME</span>
     <h1>OUR EVENTS</h1>
   </div>
 
@@ -817,7 +816,6 @@ events.forEach((event, index) => {
   title.textContent = event.name;
 
   const subtitle = document.createElement("p");
-  subtitle.textContent = "VIEW GALLERY";
 
   card.appendChild(cover);
   card.appendChild(title);
@@ -1181,7 +1179,22 @@ input, select {
   border-radius: 8px;
   font-size: 1rem;
 }
+/* PERFORMANCE IMPROVEMENTS */
 
+.event-cover img,
+.gallery-photo img {
+    content-visibility: auto;
+}
+
+.gallery-photo {
+    contain: layout paint;
+}
+
+.gallery-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+} 
 input:focus, select:focus {
   border-color: #c19a6b;
   outline: none;
@@ -1261,7 +1274,6 @@ button {
         </div></a><!-- to top arrow end -->
     
         <!-- scripts start -->
-        <script src="https://maps.googleapis.com/maps/api/js" type="text/javascript">
         </script> 
         <script src="js/plugins.js" type="text/javascript">
         </script> 

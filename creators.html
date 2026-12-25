@@ -180,9 +180,7 @@ window.addEventListener("load", function(){
 
     <div class="portfolio-header">
       <div>
-        <span>CREATOR PORTFOLIO</span>
         <h2 id="portfolioName"></h2>
-        <p>Explore the creative work and portfolio.</p>
       </div>
 
       <button class="close-portfolio" onclick="closePortfolio()">×</button>
@@ -601,6 +599,7 @@ window.addEventListener("load", function(){
 
 </style>
 
+
 <script>
 const creators = [
   "Chum Darang",
@@ -619,19 +618,27 @@ const creators = [
 
 const creatorGrid = document.getElementById("creatorGrid");
 
-creators.forEach((name, index) => {
+creators.forEach((name) => {
 
   const folder = name;
 
   const card = document.createElement("div");
   card.className = "creator-card";
 
-  card.innerHTML = `
-    <img src="img/creators/${folder}/1.jpg" alt="${name}">
-    <div class="creator-info">
-      <h3>${name}</h3>
-    </div>
-  `;
+  const cover = document.createElement("img");
+  cover.src = `img/creators/${folder}/1.jpg`;
+  cover.alt = name;
+
+  // Hide card image if the cover does not exist
+  cover.onerror = () => cover.remove();
+
+  card.appendChild(cover);
+
+  const info = document.createElement("div");
+  info.className = "creator-info";
+  info.innerHTML = `<h3>${name}</h3>`;
+
+  card.appendChild(info);
 
   card.onclick = () => openPortfolio(name, folder);
 
@@ -647,6 +654,7 @@ function openPortfolio(name, folder) {
 
   gallery.innerHTML = "";
 
+  // Check up to 9 images automatically
   for (let i = 1; i <= 9; i++) {
 
     const img = document.createElement("img");
@@ -655,7 +663,15 @@ function openPortfolio(name, folder) {
     img.alt = `${name} Portfolio ${i}`;
     img.loading = "lazy";
 
-    img.onclick = () => openLightbox(img.src);
+    // Remove missing images completely
+    // No broken icons or empty placeholders
+    img.onerror = function() {
+      this.remove();
+    };
+
+    img.onclick = function() {
+      openLightbox(this.src);
+    };
 
     gallery.appendChild(img);
   }
@@ -687,6 +703,8 @@ function openLightbox(src) {
 function closeLightbox() {
 
   document.getElementById("imageLightbox").classList.remove("active");
+
+  document.getElementById("lightboxImage").src = "";
 }
 
 
@@ -699,6 +717,7 @@ document.addEventListener("keydown", function(e) {
 
 });
 </script>
+
 
 
 
