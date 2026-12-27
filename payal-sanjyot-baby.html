@@ -81,74 +81,93 @@ Sairaj Parab        </title>
 
         
 <!-- Wedding Photos Gallery: "Reva & Zach" -->
-<section style="background: #f5ede6; padding: 30px 0; min-height:100vh;">
+
+<section class="christina-gallery">
   <div class="gallery-container">
 
-    <!-- 3x3 Grid -->
     <div class="grid three">
-      <img src="img/couple2/wedd1.jpeg" alt="">
-      <img src="img/couple2/wedd2.jpeg" alt="">
-      <img src="img/couple2/wedd3.jpeg" alt="">
-      <img src="img/couple2/wedd4.jpeg" alt="">
-      <img src="img/couple2/wedd5.jpeg" alt="">
-      <img src="img/couple2/wedd6.jpeg" alt="">
-      <img src="img/couple2/wedd7.jpeg" alt="">
-      <img src="img/couple2/wedd8.jpeg" alt="">
-      <img src="img/couple2/wedd9.jpeg" alt="">
+      <img src="img/Payal & Sanjyot baby/2.jpg" alt="">
+      <img src="img/Payal & Sanjyot baby/3.jpg" alt="">
+      <img src="img/Payal & Sanjyot baby/1.jpg" alt="">
+      <img src="img/Payal & Sanjyot baby/12.jpg" alt="">
+      <img src="img/Payal & Sanjyot baby/6.jpg" alt="">
+      <img src="img/Payal & Sanjyot baby/8.jpg" alt="">
+      <img src="img/Payal & Sanjyot baby/9.jpg" alt="">
+      <img src="img/Payal & Sanjyot baby/10.jpg" alt="">
+      <img src="img/Payal & Sanjyot baby/11.jpg" alt="">
     </div>
 
   </div>
 </section>
 
 <style>
-.gallery-container {
-  width: 95%;
+
+.christina-gallery {
+  width: 100%;
+  min-height: 100vh;
+  background: #f5ede6;
+  padding: 30px 0;
+  margin: 0;
+}
+
+.christina-gallery .gallery-container {
+  width: 96%;
   margin: 0 auto;
 }
 
-/* 3x3 Grid */
-.grid.three {
+/* Large 3-column grid */
+.christina-gallery .grid.three {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 15px;
-}
-
-/* Image styling */
-.grid.three img {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
   width: 100%;
-  height: 320px;              /* fixed height for uniform look */
-  object-fit: cover;          /* crop sides but not top */
-  object-position: center top; /* ensures top part stays visible */
-  border-radius: 0px;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
+/* Large images without cropping */
+.christina-gallery .grid.three img {
+  width: 100%;
+  height: 420px;
+  display: block;
+  object-fit: contain;
+  object-position: center;
+  background: #f5ede6;
+  border-radius: 0;
+  margin: 0;
+  padding: 0;
+}
 
-
-/* ✅ Tablet Responsive */
+/* Tablet */
 @media (max-width: 900px) {
-  .grid.three {
+  .christina-gallery .grid.three {
     grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
   }
-  .grid.three img {
-    height: 280px;
+
+  .christina-gallery .grid.three img {
+    height: 350px;
   }
 }
 
-/* ✅ Mobile Responsive */
+/* Mobile */
 @media (max-width: 600px) {
-  .grid.three {
-    grid-template-columns: 1fr;
+  .christina-gallery .gallery-container {
+    width: 96%;
   }
-  .grid.three img {
+
+  .christina-gallery .grid.three {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 12px;
+  }
+
+  .christina-gallery .grid.three img {
     height: auto;
-    object-fit: contain;      /* shows full image without cropping */
-    object-position: center;
+    max-height: 500px;
+    aspect-ratio: auto;
+    object-fit: contain;
   }
 }
+
 </style>
-
-
 
 
 
